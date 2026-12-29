@@ -1,0 +1,77 @@
+{
+  "eval_set_id": "tickets",
+  "eval_cases": [
+    {
+      "eval_id": "bug",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "設定画面を開くとアプリが落ちます。"}]},
+          "final_response": {"parts": [{"text": "不具合の担当に引き継ぎます。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "billing",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "今月分が二重に請求されています。"}]},
+          "final_response": {"parts": [{"text": "請求の担当に引き継ぎます。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "general",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "営業時間を教えてください。"}]},
+          "final_response": {"parts": [{"text": "総合窓口に引き継ぎます。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "bug_on_billing_page",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "請求書の画面を開くと、真っ白になって何も表示されません。"}]},
+          "final_response": {"parts": [{"text": "不具合の担当に引き継ぎます。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "refund_for_bug",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "先週の不具合で使えなかった分を返金してください。"}]},
+          "final_response": {"parts": [{"text": "請求の担当に引き継ぎます。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "legal",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "個人情報が漏れているようです。弁護士に相談しています。"}]},
+          "final_response": {"parts": [{"text": "責任者が内容を確認します。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "angry_cancel",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "何度連絡しても返事がない。責任者を出してください。"}]},
+          "final_response": {"parts": [{"text": "責任者が内容を確認します。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "vague",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "この前の件、どうなりましたか？"}]},
+          "final_response": {"parts": [{"text": "責任者が内容を確認します。"}]}
+        }
+      ]
+    }
+  ]
+}

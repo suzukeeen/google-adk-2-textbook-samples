@@ -1,0 +1,21 @@
+{
+  "eval_set_id": "simulated",
+  "eval_cases": [
+    {
+      "eval_id": "answers_when_asked",
+      "conversation_scenario": {
+        "starting_prompt": "贈り物を選んでほしいです。",
+        "conversation_plan": "友人の引っ越し祝いを探している。予算は3000円、好みはコーヒーだと、聞かれたら答える。提案を1つ受け取ったら終える。",
+        "user_persona": "NOVICE"
+      }
+    },
+    {
+      "eval_id": "changes_budget",
+      "conversation_scenario": {
+        "starting_prompt": "同僚への贈り物を選んでください。予算は3000円で、紅茶が好きな人です。",
+        "conversation_plan": "提案を受け取ったら、予算を1000円に下げて選び直すよう頼む。新しい提案を受け取ったら終える。",
+        "user_persona": "EXPERT"
+      }
+    }
+  ]
+}

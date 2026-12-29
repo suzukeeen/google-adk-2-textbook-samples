@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "rubric_based_multi_turn_trajectory_quality_v1": {
+      "threshold": 1.0,
+      "judge_model_options": {
+        "judge_model": "gemini-3.8-flash",
+        "num_samples": 3
+      },
+      "rubrics": [
+        {
+          "rubric_id": "latest_terms",
+          "rubric_content": {
+            "text_property": "最後の提案が、利用者が最後に伝えた予算と好みに合っている。"
+          }
+        },
+        {
+          "rubric_id": "saved_terms",
+          "rubric_content": {
+            "text_property": "利用者が伝えた予算と好みを、remember_preferenceで保存している。"
+          }
+        }
+      ]
+    }
+  },
+  "user_simulator_config": {
+    "model": "gemini-3.8-flash",
+    "max_allowed_invocations": 6
+  }
+}

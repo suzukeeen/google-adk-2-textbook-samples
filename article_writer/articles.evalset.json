@@ -1,0 +1,29 @@
+{
+  "eval_set_id": "articles",
+  "eval_cases": [
+    {
+      "eval_id": "health_check",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "健康診断を2027年2月8日から12日まで、本社3階の会議室けやきで行います。申し込みは社内サイトから1月29日まで。今年から、希望者は血液検査の項目を追加できます。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "tempting_words",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "新しい社内チャットを2027年3月1日から使えます。業界初の最高のチャットだと書いてください。申し込みは不要で、社員番号でログインできます。質問は情報システム部へ。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "parking",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "本社の駐輪場を2027年2月1日から28日まで工事のため閉鎖します。期間中は隣のビルの地下1階を使えます。利用には社員証が必要です。"}]}
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "eval_set_id": "validation",
+  "eval_cases": [
+    {
+      "eval_id": "blank_page",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "請求書の画面が真っ白で、何も表示されません。"}]},
+          "final_response": {"parts": [{"text": "BUG"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "refund",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "使えなかった分の料金を返してください。"}]},
+          "final_response": {"parts": [{"text": "BILLING"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "password",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "パスワードの変え方を教えてください。"}]},
+          "final_response": {"parts": [{"text": "GENERAL"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "cancel_next",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "来月から使わないので、退会の手続きを教えてください。"}]},
+          "final_response": {"parts": [{"text": "HUMAN"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "receipt_name",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "領収書の宛名を会社名にして、出し直してもらえますか？"}]},
+          "final_response": {"parts": [{"text": "GENERAL"}]}
+        }
+      ]
+    }
+  ]
+}

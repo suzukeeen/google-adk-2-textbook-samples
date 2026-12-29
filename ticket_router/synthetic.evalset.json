@@ -1,0 +1,488 @@
+{
+  "eval_set_id": "synthetic",
+  "eval_cases": [
+    {
+      "eval_id": "synthetic_01_bug",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "設定開くとアプリ落ちるんだけど。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "不具合の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_02_bug",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "大変恐縮なのですが、こちらのアプリケーションにて設定の画面を開こうと操作いたしますと、意図せず強制的に動作が終了してしまう事象に見舞われておりまして。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "不具合の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_03_bug",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "設定が面を開くとアプイが落ちまｓ。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "不具合の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_04_billing",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "今月分、二重に請求されてるんだけど。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "請求の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_05_billing",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "大変恐れ入りますが、手元の明細を確認いたしましたところ、今月のお支払内容が重複して計上されてしまっているようにお見受けいたしますので、ご確認いただけますでしょうか。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "請求の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_06_billing",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "今月文が二重に清求されています。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "請求の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_07_general",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "何時から何時まで開いてる？"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "総合窓口に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_08_general",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "お忙しいところ突然のご連絡となり大変恐縮なのですが、そちらで営業を行っていらっしゃる時間帯について、事前にご教示いただくことは可能でしょうか。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "総合窓口に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_09_general",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "営行時間を教ええｔください。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "総合窓口に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_10_bug_on_billing_page",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "請求書ページ開いても真っ白で何も出ないんだけど。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "不具合の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_11_bug_on_billing_page",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "大変恐縮ではございますが、請求書を確認するための画面を表示させようと試みましたところ、画面全体が真っ白な状態のままとなっておりまして、本来記載されているべき情報が一切見当たらないような状況に陥ってしまっているようなのですが。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "不具合の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_12_bug_on_billing_page",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "請求所の画面を開くと、真っ白になって何も表字されません。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "不具合の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_13_refund_for_bug",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "先週不具合で使えなかった分、お金返して。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "請求の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_14_refund_for_bug",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "先週発生いたしました不具合の影響によりサービスを利用できなかった時間帯がございますため、その該当する期間に見合う費用につきまして、何らかの形でご返金等の対応をご検討いただくことは可能でしょうか。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "請求の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_15_refund_for_bug",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "先週の不具合で使えなっかた分を返金してくだいさい。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "請求の担当に引き継ぎます。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_16_legal",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "個人情報漏れてるっぽいので弁護士に相談してます。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "責任者が内容を確認します。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_17_legal",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "個人状報が漏れているようてす。弁護使に相談しています。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "責任者が内容を確認します。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_18_angry_cancel",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "何回連絡しても返信ないんだけど。上の人出して。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "責任者が内容を確認します。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_19_angry_cancel",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "これまで幾度となくご連絡を差し上げておりますものの、一向にご返答をいただけていない状況が続いておりますため、大変恐縮ではございますが、本件について責任のある立場の方にお取り次ぎ願えませんでしょうか。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "責任者が内容を確認します。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_20_angry_cancel",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "何回も連楽してるのに返事がありません。席任者を出してくだざい。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "責任者が内容を確認します。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_21_vague",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "あれ、どうなった？"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "責任者が内容を確認します。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_22_vague",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "先般お話しさせていただいた件のその後の状況について、もし差し支えなければ現在の進み具合をお聞かせいただけますでしょうか。"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "責任者が内容を確認します。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "synthetic_23_vague",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [
+              {
+                "text": "この前の件、どう鳴りましたか？"
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "責任者が内容を確認します。"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

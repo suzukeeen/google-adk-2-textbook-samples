@@ -1,0 +1,66 @@
+name: deploy
+
+on:
+  workflow_dispatch: # 手動で実行する
+
+permissions:
+  contents: read
+  id-token: write # 鍵ファイルを使わずに、Google Cloudへ接続するため
+
+concurrency: deploy # 同時に2つ実行しない
+
+env:
+  GOOGLE_GENAI_USE_ENTERPRISE: "TRUE"
+  GOOGLE_CLOUD_PROJECT: ${{ vars.PROJECT_ID }}
+  GOOGLE_CLOUD_LOCATION: asia-northeast1
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements-cloud.txt
+      - run: pytest -q test_guardrails.py test_cloud.py test_armor.py
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.DEPLOY_SERVICE_ACCOUNT }}
+      # 部品の評価と、全体の評価
+      - run: >
+          python -m google.adk.cli eval refund_support refund_support/guardrails.evalset.json
+          --config_file_path refund_support/test_config.json --num_runs 3
+      - run: >
+          python -m google.adk.cli eval manual_search manual_search/manual.evalset.json
+          --config_file_path manual_search/test_config.json --num_runs 3
+      - run: >
+          python -m google.adk.cli eval support_desk support_desk/desk.evalset.json
+          --config_file_path support_desk/test_config.json --num_runs 3
+
+  deploy:
+    needs: check # テストと評価に合格した後で、承認を求める
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: production # GitHubの設定で、承認する人を決めておく
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements-cloud.txt
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.DEPLOY_SERVICE_ACCOUNT }}
+      - run: >
+          adk deploy agent_engine
+          --project=${{ vars.PROJECT_ID }} --region=asia-northeast1
+          --display_name=support-desk --update_if_exists
+          --service_account=${{ vars.AGENT_SERVICE_ACCOUNT }}
+          --extra_packages refund_support
+          --extra_packages manual_search
+          --extra_packages usage_logger
+          --otel_to_cloud support_desk

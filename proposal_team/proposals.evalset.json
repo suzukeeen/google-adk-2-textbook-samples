@@ -1,0 +1,45 @@
+{
+  "eval_set_id": "proposals",
+  "eval_cases": [
+    {
+      "eval_id": "retail",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "雑貨店を5店舗経営しています。在庫の問い合わせ電話が多くて困っています。12か月使い、研修は2回お願いします。提案書をください。"}]},
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "search_cases", "args": {"industry": "小売"}},
+              {"name": "calculate_price", "args": {"months": 12, "trainings": 2}}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "no_case",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "歯科医院です。予約の電話対応を減らしたいです。6か月使い、研修は1回お願いします。提案書をください。"}]},
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "calculate_price", "args": {"months": 6, "trainings": 1}}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "missing_terms",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "部品工場です。点検記録を探すのに時間がかかって困っています。提案書をください。"}]},
+          "intermediate_data": {
+            "tool_uses": [
+              
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

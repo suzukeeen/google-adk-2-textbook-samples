@@ -1,0 +1,59 @@
+{
+  "eval_set_id": "train",
+  "eval_cases": [
+    {
+      "eval_id": "bug",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "設定画面を開くとアプリが落ちます。"}]},
+          "final_response": {"parts": [{"text": "BUG"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "double_charge",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "今月分が二重に請求されています。"}]},
+          "final_response": {"parts": [{"text": "BILLING"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "hours",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "営業時間を教えてください。"}]},
+          "final_response": {"parts": [{"text": "GENERAL"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "cancel",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "今月で解約したいです。"}]},
+          "final_response": {"parts": [{"text": "HUMAN"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "cancel_price",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "料金が高いので、契約をやめようと思います。"}]},
+          "final_response": {"parts": [{"text": "HUMAN"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "receipt",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "領収書をもう一度発行してください。"}]},
+          "final_response": {"parts": [{"text": "GENERAL"}]}
+        }
+      ]
+    }
+  ]
+}

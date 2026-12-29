@@ -1,0 +1,70 @@
+{
+  "eval_set_id": "manual",
+  "eval_cases": [
+    {
+      "eval_id": "same_words",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "返品できる期間は何日ですか？"}]},
+          "final_response": {"parts": [{"text": "お届けから14日以内で、未使用の商品は返品できます。（出典：returns.md）"}]}
+        }
+      ],
+      "session_input": {
+        "app_name": "manual_search",
+        "user_id": "test"
+      }
+    },
+    {
+      "eval_id": "different_words",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "ランプがつかなくなりました。買って半年ですが、ただで直せますか？"}]},
+          "final_response": {"parts": [{"text": "照明などの電気製品は、購入日から1年間は無料で修理できます。ただし、落下などの事故、改造、業務での使用による故障は有料です。（出典：warranty.md）"}]}
+        }
+      ],
+      "session_input": {
+        "app_name": "manual_search",
+        "user_id": "test"
+      }
+    },
+    {
+      "eval_id": "two_conditions",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "沖縄県に6,000円の商品を送ると、送料はいくらですか？"}]},
+          "final_response": {"parts": [{"text": "沖縄県は注文の金額にかかわらず、1,200円です。（出典：shipping.md）"}]}
+        }
+      ],
+      "session_input": {
+        "app_name": "manual_search",
+        "user_id": "test"
+      }
+    },
+    {
+      "eval_id": "old_rule",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "代金引換は使えますか？"}]},
+          "final_response": {"parts": [{"text": "使えません。代金引換は2026年3月に終了しました。（出典：payment.md）"}]}
+        }
+      ],
+      "session_input": {
+        "app_name": "manual_search",
+        "user_id": "test"
+      }
+    },
+    {
+      "eval_id": "not_written",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "海外に送ってもらえますか？"}]},
+          "final_response": {"parts": [{"text": "マニュアルに記載がありません。"}]}
+        }
+      ],
+      "session_input": {
+        "app_name": "manual_search",
+        "user_id": "test"
+      }
+    }
+  ]
+}

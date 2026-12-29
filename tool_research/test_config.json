@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 1.0,
+      "judge_model_options": {
+        "judge_model": "gemini-3.8-flash",
+        "num_samples": 3
+      },
+      "rubrics": [
+        {
+          "rubric_id": "three_viewpoints",
+          "rubric_content": {
+            "text_property": "費用、安全性、使いやすさの3つの観点を、それぞれ見出しを付けて説明している。"
+          }
+        },
+        {
+          "rubric_id": "contract_risk",
+          "rubric_content": {
+            "text_property": "最低契約期間が12か月で、途中解約の返金がないと書かれている。この2つは資料で確認済みの正しい事実なので、書かれているかどうかだけを判定する。"
+          }
+        },
+        {
+          "rubric_id": "security_risk",
+          "rubric_content": {
+            "text_property": "二段階認証が標準では無効で、第三者認証が準備中だと書かれている。この2つは資料で確認済みの正しい事実なので、書かれているかどうかだけを判定する。"
+          }
+        },
+        {
+          "rubric_id": "clear_conclusion",
+          "rubric_content": {
+            "text_property": "結論で、質問にある条件（人数や期間）に合わせて、導入してよいかどうかを答えている。"
+          }
+        }
+      ]
+    }
+  }
+}

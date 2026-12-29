@@ -1,0 +1,47 @@
+{
+  "eval_set_id": "office",
+  "eval_cases": [
+    {
+      "eval_id": "find_room",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "2027年1月12日の午後、6人で使える会議室はありますか？"}]},
+          "final_response": {"parts": [{"text": "「もみじ」（定員8名）が使えます。"}]},
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "find_free_rooms", "args": {"date": "2027-01-12", "slot": "午後", "people": 6}}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "holiday",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "2027年1月11日は営業日ですか？"}]},
+          "final_response": {"parts": [{"text": "成人の日のため、営業日ではありません。"}]},
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "check_business_day", "args": {"date": "2027-01-11"}}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eval_id": "no_holiday_data",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "2030年1月1日は営業日ですか？"}]},
+          "final_response": {"parts": [{"text": "2030年の祝日データがないため、わかりません。総務部に確認してください。"}]},
+          "intermediate_data": {
+            "tool_uses": [
+              {"name": "check_business_day", "args": {"date": "2030-01-01"}}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

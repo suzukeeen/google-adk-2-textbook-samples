@@ -1,0 +1,21 @@
+{
+  "eval_set_id": "research",
+  "eval_cases": [
+    {
+      "eval_id": "sales_team",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "タスクリーフを営業部30人で導入すべきか、レポートをください。"}]}
+        }
+      ]
+    },
+    {
+      "eval_id": "short_term",
+      "conversation": [
+        {
+          "user_content": {"parts": [{"text": "タスクリーフを3か月だけ試しに使いたいです。導入してよいか、レポートをください。"}]}
+        }
+      ]
+    }
+  ]
+}

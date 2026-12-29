@@ -1,0 +1,10 @@
+{
+  "eval_config": {
+    "criteria": {
+      "response_match_score": 1.0
+    }
+  },
+  "app_name": "ticket_classifier",
+  "train_eval_set": "train",
+  "validation_eval_set": "validation"
+}

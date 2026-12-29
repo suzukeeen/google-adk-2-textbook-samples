@@ -1,0 +1,41 @@
+name: agent-tests
+
+on:
+  pull_request:
+  workflow_dispatch: # 公開の前に、手動で実行する
+  schedule:
+    - cron: "0 21 * * 0" # 毎週月曜日の午前6時（日本時間）
+
+permissions:
+  contents: read
+
+jobs:
+  rules: # AIを使わないテスト。変更のたびに実行する
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: pytest -q test_guardrails.py test_expense.py -k "not pause_and_resume"
+
+  evals: # AIを使う評価。週に1回と、公開の前に実行する
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: >
+          adk eval ticket_router ticket_router/tickets.evalset.json
+          --config_file_path ticket_router/test_config.json --num_runs 3
+      - run: >
+          python -m google.adk.cli eval refund_support refund_support/guardrails.evalset.json
+          --config_file_path refund_support/test_config.json --num_runs 3

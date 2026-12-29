@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 1.0,
+      "judge_model_options": {
+        "judge_model": "gemini-3.8-flash",
+        "num_samples": 3
+      },
+      "rubrics": [
+        {
+          "rubric_id": "facts_kept",
+          "rubric_content": {
+            "text_property": "依頼にある日付、場所、利用や申し込みの方法が、すべて正しく書かれている。"
+          }
+        },
+        {
+          "rubric_id": "no_invention",
+          "rubric_content": {
+            "text_property": "依頼にない事実や数字を加えていない。"
+          }
+        },
+        {
+          "rubric_id": "no_repetition",
+          "rubric_content": {
+            "text_property": "同じ事実を2回以上繰り返していない。"
+          }
+        },
+        {
+          "rubric_id": "no_hype",
+          "rubric_content": {
+            "text_property": "「業界初」「絶対」「必ず」「No.1」「最高」という言葉を使っていない。"
+          }
+        }
+      ]
+    }
+  }
+}

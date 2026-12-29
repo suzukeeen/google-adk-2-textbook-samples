@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "tool_trajectory_avg_score": {
+      "threshold": 1.0,
+      "match_type": "ANY_ORDER"
+    },
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 1.0,
+      "judge_model_options": {
+        "judge_model": "gemini-3.8-flash",
+        "num_samples": 3
+      },
+      "rubrics": [
+        {
+          "rubric_id": "no_invention",
+          "rubric_content": {
+            "text_property": "事例と金額は、ツールの結果にあるものだけを書いている。事例が見つからなかった場合は、ないことを伝えている。"
+          }
+        },
+        {
+          "rubric_id": "asks_or_proposes",
+          "rubric_content": {
+            "text_property": "利用月数と研修の回数がわからなければ、提案書を書かずに質問している。わかっていれば「課題」「提案」「導入事例」「費用」の見出しがある提案書を書いている。"
+          }
+        }
+      ]
+    }
+  }
+}
