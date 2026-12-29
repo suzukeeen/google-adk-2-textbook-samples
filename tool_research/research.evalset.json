@@ -5,7 +5,7 @@
       "eval_id": "sales_team",
       "conversation": [
         {
-          "user_content": {"parts": [{"text": "タスクリーフを営業部30人で導入すべきか、レポートをください。"}]}
+          "user_content": {"parts": [{"text": "ツールAを営業部30人で導入すべきか、レポートをください。"}]}
         }
       ]
     },
@@ -13,7 +13,7 @@
       "eval_id": "short_term",
       "conversation": [
         {
-          "user_content": {"parts": [{"text": "タスクリーフを3か月だけ試しに使いたいです。導入してよいか、レポートをください。"}]}
+          "user_content": {"parts": [{"text": "ツールAを3か月だけ試しに使いたいです。導入してよいか、レポートをください。"}]}
         }
       ]
     }
